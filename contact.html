@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Fashion Show</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      overflow-x: hidden;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #121212;
+      color: #f5f5f5;
+    }
+
+    nav {
+      background-color: rgb(126, 125, 125);
+    }
+
+    a {
+      font-family: serif;
+    }
+
+    li {
+      list-style-type: none;
+    }
+
+    .dropdown-menu {
+      border-radius: 10px;
+      padding: 10px 0;
+      margin-top: 10px;
+    }
+
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?fashion,runway') center/cover no-repeat;
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      background-color: #1e1e1e;
+      border: none;
+      color: #f5f5f5;
+      border-radius: 8px;
+      padding: 10px;
+      transition: 0.3s;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      box-shadow: 0 0 10px #ff4c60;
+    }
+
+    .btn-custom {
+      background-color: #ff4c60;
+      border-radius: 50px;
+      padding: 10px 30px;
+      color: white;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .btn-custom:hover {
+      background-color: #ff1f3d;
+      color: white;
+    }
+
+    .info-card {
+      background-color: #1e1e1e;
+      border-radius: 12px;
+      padding: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .info-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(255, 76, 96, 0.5);
+    }
+
+    h2 {
+      border-bottom: 2px solid #ff4c60;
+      display: inline-block;
+      padding-bottom: 5px;
+      margin-bottom: 20px;
+    }
+
+    iframe {
+      border-radius: 12px;
+      border: none;
+      width: 100%;
+      height: 350px;
+      margin-bottom: 30px;
+    }
+
+    .faq-item {
+      background-color: #1e1e1e;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      padding: 15px;
+      transition: 0.3s;
+    }
+
+    .faq-item:hover {
+      box-shadow: 0 8px 25px rgba(255, 76, 96, 0.5);
+    }
+
+    .social-icons a {
+      color: #ff4c60;
+      font-size: 1.5rem;
+      margin-right: 15px;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ff1f3d;
+    }
+
+    .fashion-footer {
+      background: #000;
+      border-top: 1px solid #444;
+    }
+
+    .brand-title {
+      letter-spacing: 1px;
+      font-size: 28px;
+    }
+
+    .footer-title {
+      font-size: 17px;
+      letter-spacing: .5px;
+      color: #fff;
+    }
+
+    .footer-text {
+      color: #bdbdbd;
+      line-height: 1.7;
+    }
+
+    .footer-list li {
+      margin-bottom: 10px;
+    }
+
+    .footer-list a {
+      color: #d3d3d3;
+      text-decoration: none;
+      transition: .3s;
+    }
+
+    .footer-list a:hover {
+      color: #fff;
+      padding-left: 4px;
+    }
+
+    .social-icons a {
+      font-size: 22px;
+      margin-right: 12px;
+      color: #bdbdbd;
+      transition: .3s;
+    }
+
+    .social-icons a:hover {
+      color: #fff;
+    }
+
+    .copyright {
+      border-top: 1px solid #333;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="row">
+    <div class="col-sm-12 ">
+      <nav class="navbar justify-content-center">
+        <a href="home.html" class="nav-link text-white px-4">HOME</a>
+        <a href="about.html" class="nav-link text-white px-4">ABOUT US</a>
+        <a href="services.html" class="nav-link text-white px-4">SERVICES</a>
+        <li class="nav-item dropdown">
+          <a href="n2.html" class="nav-link text-white px-4 dropdown-toggle" data-bs-toggle="dropdown"></a>
+          <ul class="dropdown-menu">
+            <li><a href="team.html" class="dropdown-item">TEAM</a></li>
+            <li><a href="blog.html" class="dropdown-item">BLOG</a></li>
+            <li><a href="single blog.html" class="dropdown-item">SINGLE BLOG</a></li>
+          </ul>
+        </li>
+        <a href="portfolio.html" class="nav-link text-white px-4">PORTFOLIO</a>
+        <li class="nav-item dropdown">
+          <a href="portfolio.html" class="nav-link text-white px-4 dropdown-toggle" data-bs-toggle="dropdown"></a>
+          <ul class="dropdown-menu">
+            <li><a href="single port.html" class="dropdown-item">SINGLE PORTFOLIO</a></li>
+            <li><a href="pricing.html" class="dropdown-item">PRICING</a></li>
+          </ul>
+        </li>
+        <a href="contact.html" class="nav-link text-white px-4">CONTACT</a>
+      </nav>
+    </div>
+  </div>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <h1>Contact Us - Fashion Show</h1>
+      <p>Reach out to collaborate, attend, or inquire about our latest collections!</p>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Get In Touch</h2>
+    <div class="row">
+      <div class="col-lg-6 mb-4">
+        <form class="contact-form">
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name">
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email">
+          </div>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Subject">
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="6" placeholder="Message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-custom">Send Message</button>
+        </form>
+      </div>
+      <div class="col-lg-6">
+        <div class="info-card mb-3">
+          <h5>Event Location</h5>
+          <p>Fashion Avenue, Style City, 12345</p>
+        </div>
+        <div class="info-card mb-3">
+          <h5>Email</h5>
+          <p>info@fashion-show.com</p>
+        </div>
+        <div class="info-card mb-3">
+          <h5>Phone</h5>
+          <p>+987 654 3210</p>
+        </div>
+        <div class="info-card mb-3">
+          <h5>Follow Us</h5>
+          <div class="social-icons">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Map Section -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Our Venue</h2>
+    <iframe src="https://maps.google.com/maps?q=New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h5>How can I attend the fashion show?</h5>
+      <p>You can register through our contact form or subscribe to our newsletter for tickets and updates.</p>
+    </div>
+    <div class="faq-item">
+      <h5>Do you accept collaborations with designers?</h5>
+      <p>Yes! We are always looking for talented designers to showcase their collections on our runway.</p>
+    </div>
+    <div class="faq-item">
+      <h5>Can I provide feedback on the event?</h5>
+      <p>Absolutely. We value your feedback and continuously strive to improve our fashion shows.</p>
+    </div>
+  </section>
+
+  <!-- Team / Support Section -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Meet Our Event Team</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card bg-dark text-white text-center p-3 h-100 shadow-sm">
+          <video src="v3.mp4" controls loop class=" rounded-circle mb-3"></video>
+
+          <h5>Anna Smith</h5>
+          <p>Event Coordinator</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card bg-dark text-white text-center p-3 h-100 shadow-sm">
+          <video src="v5.mp4" controls loop class=" rounded-circle mb-3"></video>
+          <h5>Michael Lee</h5>
+          <p>Runway Director</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card bg-dark text-white text-center p-3 h-100 shadow-sm">
+          <video src="v4.mp4" controls loop class=" rounded-circle mb-3"></video>
+
+          <h5>Laura Kim</h5>
+          <p>Public Relations</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="fashion-footer text-white pt-5 pb-4">
+    <div class="container">
+
+      <div class="row">
+
+        <!-- Brand -->
+        <div class="col-md-4 mb-4">
+          <h3 class="fw-bold mb-3 brand-title">ShoLebas</h3>
+          <p class="footer-text">
+            Your fashion destination for premium-quality clothing, fast delivery, and modern trends.
+          </p>
+
+          <div class="social-icons mt-3">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="col-md-2 mb-4">
+          <h5 class="fw-semibold footer-title">Quick Links</h5>
+          <ul class="list-unstyled mt-3 footer-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-semibold footer-title">Customer Service</h5>
+          <ul class="list-unstyled mt-3 footer-list">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Returns & Exchange</a></li>
+            <li><a href="#">Order Tracking</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-semibold footer-title">Contact Us</h5>
+          <ul class="list-unstyled mt-3 footer-text small">
+            <li><i class="bi bi-telephone"></i> +93 78 000 0000</li>
+            <li><i class="bi bi-envelope"></i> support@sholebas.com</li>
+            <li><i class="bi bi-geo-alt"></i> Herat, Afghanistan</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-4 pt-3 copyright">
+        <p class="small mb-0">© 2025 ShoLebas — All Rights Reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</body>
+
+</html>

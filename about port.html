@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: black;
+            overflow-x: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .hero {
+            background: url('https://source.unsplash.com/1600x600/?technology,team') center/cover no-repeat;
+            color: white;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .card img {
+            height: 200px;
+        }
+
+        .carousel-item img {
+            height: 700px;
+            width: 90%;
+            margin: auto;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-dark bg-black border-bottom border-secondary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">ShoLebas</a>
+            <div>
+                <a class="nav-link d-inline text-white" href="portfolio.html">About</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Header -->
+    <section class="hero">
+        <div>
+            <h1 class="display-4 fw-bold">About Us</h1>
+            <p class="lead">We provide the best experiences to our visitors through innovation and creativity.</p>
+        </div>
+    </section>
+
+    <!-- Team & Website Section -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4 text-white">Our Team & Website</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <img src="f1.jpg" class="card-img-top" alt="Our Team">
+                    <div class="card-body">
+                        <h5 class="card-title">Professional Team</h5>
+                        <p class="card-text">Our team is highly experienced in web design and development, dedicated to
+                            delivering top-notch solutions.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <img src="f2.jpg" class="card-img-top" alt="Our Office">
+                    <div class="card-body">
+                        <h5 class="card-title">Our Office</h5>
+                        <p class="card-text">Our workspace inspires creativity and innovation, fostering a productive
+                            environment for our team.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <img src="f3.jpg" class="card-img-top" alt="Our Website">
+                    <div class="card-body">
+                        <h5 class="card-title">Our Website</h5>
+                        <p class="card-text">Our website is designed to provide users with a seamless and enjoyable
+                            browsing experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4 text-white">Our Projects</h2>
+        <div id="projectsCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="i5.jpg" class="d-block " alt="Project 1">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Project One</h5>
+                        <p>Innovative web design that meets client needs.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="i9.jpg" class="d-block " alt="Project 2">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Project Two</h5>
+                        <p>Creative solutions for mobile and web applications.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="n6.jpg" class="d-block " alt="Project 3">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Project Three</h5>
+                        <p>Collaborative projects with excellent results.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#projectsCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#projectsCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

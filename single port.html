@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #121212;
+      color: #f5f5f5;
+      overflow-x: hidden;
+    }
+
+    nav {
+      background-color: rgb(126, 125, 125);
+    }
+
+    a {
+      font-family: serif;
+    }
+
+    li {
+      list-style-type: none;
+    }
+
+    .dropdown-menu {
+      border-radius: 10px;
+      padding: 10px 0;
+      margin-top: 10px;
+    }
+
+    .hero {
+      background: url(m3.jpg) center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+    }
+
+    .project-img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .carousel-item img {
+      height: 600px;
+      width: 80%;
+      object-fit: cover;
+      margin: auto;
+    }
+
+    a.btn-custom {
+      background-color: #ff4c60;
+      color: white;
+      border-radius: 50px;
+      padding: 10px 30px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a.btn-custom:hover {
+      background-color: #ff1f3d;
+      color: white;
+    }
+
+    .fashion-footer {
+      background: #000;
+      border-top: 1px solid #444;
+    }
+
+    .brand-title {
+      letter-spacing: 1px;
+      font-size: 28px;
+    }
+
+    .footer-title {
+      font-size: 17px;
+      letter-spacing: .5px;
+      color: #fff;
+    }
+
+    .footer-text {
+      color: #bdbdbd;
+      line-height: 1.7;
+    }
+
+    .footer-list li {
+      margin-bottom: 10px;
+    }
+
+    .footer-list a {
+      color: #d3d3d3;
+      text-decoration: none;
+      transition: .3s;
+    }
+
+    .footer-list a:hover {
+      color: #fff;
+      padding-left: 4px;
+    }
+
+    .social-icons a {
+      font-size: 22px;
+      margin-right: 12px;
+      color: #bdbdbd;
+      transition: .3s;
+    }
+
+    .social-icons a:hover {
+      color: #fff;
+    }
+
+    .copyright {
+      border-top: 1px solid #333;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <h1>Project Title</h1>
+      <p>Innovative design and flawless execution in one portfolio project</p>
+    </div>
+  </section>
+  <header class="container-">
+    <div class="row">
+      <div class="col-sm-12">
+        <nav class="navbar justify-content-center">
+          <a href="home.html" class="nav-link text-white px-4">HOME</a>
+          <a href="about.html" class="nav-link text-white px-4">ABOUT US</a>
+          <a href="services.html" class="nav-link text-white px-4">SERVICES</a>
+          <li class="nav-item dropdown">
+            <a href="n2.html" class="nav-link text-white px-4 dropdown-toggle" data-bs-toggle="dropdown"></a>
+            <ul class="dropdown-menu">
+              <li><a href="team.html" class="dropdown-item">TEAM</a></li>
+              <li><a href="blog.html" class="dropdown-item">BLOG</a></li>
+              <li><a href="single blog.html" class="dropdown-item">SINGLE BLOG</a></li>
+            </ul>
+          </li>
+          <a href="portfolio.html" class="nav-link text-white px-4">PORTFOLIO</a>
+          <li class="nav-item dropdown">
+            <a href="portfolio.html" class="nav-link text-white px-4 dropdown-toggle" data-bs-toggle="dropdown"></a>
+            <ul class="dropdown-menu">
+              <li><a href="single port.html" class="dropdown-item">SINGLE PORTFOLIO</a></li>
+              <li><a href="pricing.html" class="dropdown-item">PRICING</a></li>
+            </ul>
+          </li>
+          <a href="contact.html" class="nav-link text-white px-4">CONTACT</a>
+        </nav>
+      </div>
+    </div>
+    <!-- Project Details -->
+    <section class="container my-5">
+      <div class="row g-5">
+        <div class="col-lg-8">
+          <img src="g1.jpg" alt="Project Image" class="project-img mb-4">
+          <h2>About This Project</h2>
+          <p>This project showcases our commitment to high-quality design and functionality. We focused on creating a
+            seamless experience, combining modern aesthetics with user-friendly navigation. Every element has been
+            carefully crafted to reflect the uniqueness of the project and the attention to detail we put into our work.
+          </p>
+          <p>From initial concept to final execution, this portfolio piece demonstrates our creativity, technical skill,
+            and dedication to producing results that exceed expectations.</p>
+          <a href="#" class="btn btn-custom mt-3">Visit Project</a>
+        </div>
+        <div class="col-lg-4">
+          <h3>Project Info</h3>
+          <ul class="list-group list-group-flush mb-4">
+            <li class="list-group-item bg-dark text-white">Client: Creative Studio</li>
+            <li class="list-group-item bg-dark text-white">Category: Web Design</li>
+            <li class="list-group-item bg-dark text-white">Date: December 2025</li>
+            <li class="list-group-item bg-dark text-white">Skills: HTML, CSS, Bootstrap, JS</li>
+          </ul>
+
+          <h3>Other Projects</h3>
+          <div class="card mb-3 bg-dark border-0">
+            <img src="m3.jpg" class="card-img-top" alt="Other Project 1">
+            <div class="card-body">
+              <h5 class="card-title">Project Two</h5>
+              <a href="#" class="btn btn-sm btn-custom">View</a>
+            </div>
+          </div>
+          <div class="card mb-3 bg-dark border-0">
+            <img src="i5.jpg" class="card-img-top" alt="Other Project 2">
+            <div class="card-body">
+              <h5 class="card-title">Project Three</h5>
+              <a href="#" class="btn btn-sm btn-custom">View</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="container my-5">
+      <h2 class="text-center mb-4">Project Gallery</h2>
+      <div id="portfolioCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner rounded-4 shadow-sm">
+          <div class="carousel-item active">
+            <img src="m2.jpg" class="d-block " alt="Gallery 1">
+          </div>
+          <div class="carousel-item">
+            <img src="i9.jpg" class="d-block " alt="Gallery 2">
+          </div>
+          <div class="carousel-item">
+            <img src="a2.jpg" class="d-block " alt="Gallery 3">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+    <footer class="fashion-footer text-white pt-5 pb-4">
+      <div class="container">
+
+        <div class="row">
+
+          <!-- Brand -->
+          <div class="col-md-4 mb-4">
+            <h3 class="fw-bold mb-3 brand-title">ShoLebas</h3>
+            <p class="footer-text">
+              Your fashion destination for premium-quality clothing, fast delivery, and modern trends.
+            </p>
+
+            <div class="social-icons mt-3">
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <!-- Links -->
+          <div class="col-md-2 mb-4">
+            <h5 class="fw-semibold footer-title">Quick Links</h5>
+            <ul class="list-unstyled mt-3 footer-list">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Shop</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Customer Service -->
+          <div class="col-md-3 mb-4">
+            <h5 class="fw-semibold footer-title">Customer Service</h5>
+            <ul class="list-unstyled mt-3 footer-list">
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Returns & Exchange</a></li>
+              <li><a href="#">Order Tracking</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-md-3 mb-4">
+            <h5 class="fw-semibold footer-title">Contact Us</h5>
+            <ul class="list-unstyled mt-3 footer-text small">
+              <li><i class="bi bi-telephone"></i> +93 78 000 0000</li>
+              <li><i class="bi bi-envelope"></i> support@sholebas.com</li>
+              <li><i class="bi bi-geo-alt"></i> Herat, Afghanistan</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-4 pt-3 copyright">
+          <p class="small mb-0">© 2025 ShoLebas — All Rights Reserved.</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

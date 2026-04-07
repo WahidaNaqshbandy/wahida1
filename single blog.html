@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Single Blog | Sho Lebas</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #0f0f0f;
+      color: #eee;
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    nav {
+      background-color: rgb(126, 125, 125);
+    }
+
+    a {
+      font-family: serif;
+    }
+
+    li {
+      list-style-type: none;
+    }
+
+    .dropdown-menu {
+      border-radius: 10px;
+      padding: 10px 0;
+      margin-top: 10px;
+    }
+
+    .hero {
+      height: 50vh;
+      background: url(n1.jpg) center/cover no-repeat;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    .hero h1 {
+      z-index: 2;
+      font-size: 50px;
+      font-weight: bold;
+    }
+
+    .blog-img {
+      width: 100%;
+      border-radius: 16px;
+      margin: 30px 0;
+    }
+
+    .quote-box {
+      background: #181818;
+      border-left: 4px solid #c9c9c9;
+      padding: 25px;
+      font-size: 18px;
+      border-radius: 6px;
+      margin: 35px 0;
+    }
+
+    .gallery img {
+      border-radius: 14px;
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .related-post {
+      background: #181818;
+      border-radius: 14px;
+      overflow: hidden;
+      transition: .3s;
+    }
+
+    .related-post:hover {
+      transform: translateY(-8px);
+    }
+
+    .fashion-footer {
+      background: #000;
+      border-top: 1px solid #444;
+    }
+
+    .brand-title {
+      letter-spacing: 1px;
+      font-size: 28px;
+    }
+
+    .footer-title {
+      font-size: 17px;
+      letter-spacing: .5px;
+      color: #fff;
+    }
+
+    .footer-text {
+      color: #bdbdbd;
+      line-height: 1.7;
+    }
+
+    .footer-list li {
+      margin-bottom: 10px;
+    }
+
+    .footer-list a {
+      color: #d3d3d3;
+      text-decoration: none;
+      transition: .3s;
+    }
+
+    .footer-list a:hover {
+      color: #fff;
+      padding-left: 4px;
+    }
+
+    .social-icons a {
+      font-size: 22px;
+      margin-right: 12px;
+      color: #bdbdbd;
+      transition: .3s;
+    }
+
+    .social-icons a:hover {
+      color: #fff;
+    }
+
+    .copyright {
+      border-top: 1px solid #333;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="row">
+    <div class="col-sm-12">
+      <nav class="navbar justify-content-center">
+        <a href="home.html" class="nav-link text-white px-4">HOME</a>
+        <a href="about.html" class="nav-link text-white px-4">ABOUT US</a>
+        <a href="services.html" class="nav-link text-white px-4">SERVICES</a>
+        <li class="nav-item dropdown">
+          <a href="n2.html" class="nav-link text-white px-4 dropdown-toggle" data-bs-toggle="dropdown"></a>
+          <ul class="dropdown-menu">
+            <li><a href="team.html" class="dropdown-item">TEAM</a></li>
+            <li><a href="blog.html" class="dropdown-item">BLOG</a></li>
+            <li><a href="single blog.html" class="dropdown-item">SINGLE BLOG</a></li>
+          </ul>
+        </li>
+        <a href="portfolio.html" class="nav-link text-white px-4">PORTFOLIO</a>
+        <li class="nav-item dropdown">
+          <a href="portfolio.html" class="nav-link text-white px-4 dropdown-toggle" data-bs-toggle="dropdown"></a>
+          <ul class="dropdown-menu">
+            <li><a href="single port.html" class="dropdown-item">SINGLE PORTFOLIO</a></li>
+            <li><a href="pricing.html" class="dropdown-item">PRICING</a></li>
+          </ul>
+        </li>
+        <a href="contact.html" class="nav-link text-white px-4">CONTACT</a>
+      </nav>
+    </div>
+  </div>
+  <!-- HERO -->
+  <section class="hero">
+    <h1 data-aos="fade-up">Top Winter Fashion Trends 2025</h1>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <section class="container py-5">
+
+    <!-- Meta -->
+    <p class="text-secondary mb-1" data-aos="fade-up">Published: January 3, 2025</p>
+    <p class="text-secondary mb-4" data-aos="fade-up">By: <span class="text-light">Sho Lebas Team</span></p>
+
+    <!-- Main Image -->
+    <img src="g4.jpg" height="700px" class="blog-img" data-aos="fade-up">
+
+    <!-- Article Content -->
+    <h2 class="fw-bold mt-4" data-aos="fade-up">Introduction</h2>
+    <p class="mt-3" data-aos="fade-up">
+      Winter fashion in 2025 is all about comfort, bold silhouettes, and the return of soft
+      neutral colors. Oversized coats, knitted sweaters, and elegant layering create a modern
+      yet timeless look. Sho Lebas brings these trends together with quality and luxury.
+    </p>
+
+    <h3 class="fw-bold mt-4" data-aos="fade-up">1. Oversized Coats</h3>
+    <p data-aos="fade-up">
+      Oversized coats are dominating this winter. They offer a high-fashion appearance while
+      keeping you warm and cozy. The trend focuses on neutral colors such as beige, cream, and
+      charcoal.
+    </p>
+
+    <!-- Quote -->
+    <div class="quote-box" data-aos="fade-up">
+      “Fashion is not just clothing — it's a reflection of personality, confidence, and creativity.”
+    </div>
+
+    <h3 class="fw-bold mt-4" data-aos="fade-up">2. Neutral Color Palette</h3>
+    <p data-aos="fade-up">
+      Beige, off-white, mocha, and soft brown tones give a premium, calming winter aesthetic.
+      These colors also pair perfectly with dark pieces for contrast.
+    </p>
+
+    <h3 class="fw-bold mt-4" data-aos="fade-up">3. Warm Accessories</h3>
+    <p data-aos="fade-up">
+      Accessories play an important role in completing winter outfits. Soft scarves, leathergloves, and minimal jewelry
+      add texture and detail without overpowering the look.
+    </p>
+
+    <!-- Gallery -->
+    <div class="row gallery mt-4">
+      <div class="col-md-4 mb-3" data-aos="zoom-in">
+        <img src="g2.jpg">
+      </div>
+      <div class="col-md-4 mb-3" data-aos="zoom-in">
+        <img src="a4.jpg">
+      </div>
+      <div class="col-md-4 mb-3" data-aos="zoom-in">
+        <img src="g3.jpg">
+      </div>
+    </div>
+
+    <h3 class="fw-bold mt-4" data-aos="fade-up">Conclusion</h3>
+    <p data-aos="fade-up">
+      Winter 2025 offers endless possibilities for stylish and warm outfits. Sho Lebas continues
+      to inspire fashion lovers with high-quality pieces designed for elegance and comfort.
+    </p>
+
+  </section>
+
+  <!-- RELATED POSTS -->
+  <section class="container py-5">
+    <h2 class="fw-bold mb-4" data-aos="fade-up">Related Posts</h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-4" data-aos="fade-right">
+        <div class="related-post">
+          <img src="n1.jpg" class="w-100" height="200" style="object-fit: cover;">
+          <div class="p-3">
+            <h5 class="fw-bold">How to Style Dark Outfits</h5>
+            <a href="#" class="text-secondary small">Read More →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="related-post">
+          <img src="g2.jpg" class="w-100" height="200" style="object-fit: cover;">
+          <div class="p-3">
+            <h5 class="fw-bold">Top Accessories of 2025</h5>
+            <a href="#" class="text-secondary small">Read More →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="fade-left">
+        <div class="related-post">
+          <img src="g4.jpg" class="w-100" height="200" style="object-fit: cover;">
+          <div class="p-3">
+            <h5 class="fw-bold">Best Winter Color Palettes</h5>
+            <a href="#" class="text-secondary small">Read More →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <footer class="fashion-footer text-white pt-5 pb-4">
+    <div class="container">
+
+      <div class="row">
+
+        <!-- Brand -->
+        <div class="col-md-4 mb-4">
+          <h3 class="fw-bold mb-3 brand-title">ShoLebas</h3>
+          <p class="footer-text">
+            Your fashion destination for premium-quality clothing, fast delivery, and modern trends.
+          </p>
+
+          <div class="social-icons mt-3">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="col-md-2 mb-4">
+          <h5 class="fw-semibold footer-title">Quick Links</h5>
+          <ul class="list-unstyled mt-3 footer-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-semibold footer-title">Customer Service</h5>
+          <ul class="list-unstyled mt-3 footer-list">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Returns & Exchange</a></li>
+            <li><a href="#">Order Tracking</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-semibold footer-title">Contact Us</h5>
+          <ul class="list-unstyled mt-3 footer-text small">
+            <li><i class="bi bi-telephone"></i> +93 78 000 0000</li>
+            <li><i class="bi bi-envelope"></i> support@sholebas.com</li>
+            <li><i class="bi bi-geo-alt"></i> Herat, Afghanistan</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-4 pt-3 copyright">
+        <p class="small mb-0">© 2025 ShoLebas — All Rights Reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+
+</body>
+
+</html>

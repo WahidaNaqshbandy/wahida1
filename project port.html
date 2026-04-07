@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — ShoLebas</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<style>
+  :root {
+    --muted: #bfbfbf;
+    --accent: #e9dccb;
+  }
+
+  /* Global */
+  body {
+    background: #0b0b0b;
+    color: #e6e6e6;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+  }
+
+  /* HERO title */
+  .title-stroke {
+    font-weight: 900;
+    font-size: 6rem;
+    line-height: .9;
+    color: var(--accent);
+    position: relative;
+    -webkit-text-stroke: 1px rgba(0, 0, 0, 0.6);
+    letter-spacing: -6px;
+    text-transform: uppercase;
+  }
+
+  /* intro-band  */
+  .intro-band {
+    position: relative;
+    height: 180px;
+    background: #111;
+  }
+
+  .intro-band img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    display: block;
+    filter: brightness(.85);
+  }
+
+  .intro-title {
+    position: absolute;
+    bottom: 8px;
+    left: 24px;
+    font-size: 3.2rem;
+    font-weight: 800;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  /* Buttons  */
+  .btn-light {
+    background: #efe6d9;
+    color: #0b0b0b;
+    border: 1px solid rgba(255, 255, 255, .06);
+  }
+
+  .btn-outline-light {
+    border-color: rgba(255, 255, 255, .12);
+    color: #ddd;
+  }
+
+  /* Cards */
+  .card {
+    background: #0f0f0f;
+    border-color: #2a2a2a;
+  }
+
+  .project-card img {
+    height: 220px;
+    object-fit: cover;
+  }
+
+  /* Footer & links */
+  footer a {
+    color: #cfcfcf;
+    text-decoration: none;
+  }
+
+  footer a:hover {
+    color: #fff;
+  }
+
+  /* Small responsive  */
+  @media (max-width: 992px) {
+    .title-stroke {
+      font-size: 4.2rem;
+      letter-spacing: -4px;
+    }
+
+    .intro-band {
+      height: 140px;
+    }
+
+    .intro-title {
+      font-size: 2.4rem;
+      left: 18px;
+    }
+  }
+</style>
+
+<body class="bg-dark text-light">
+  <nav class="navbar navbar-dark bg-black border-bottom border-secondary">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">ShoLebas</a>
+      <div>
+        <a class="nav-link d-inline text-white" href="portfolio.html">About</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h2 class="fw-bold display-6 mb-4">Project Portfolio</h2>
+
+    <!-- Grid of projects -->
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card project-card bg-black border-secondary overflow-hidden">
+          <img src="g4.jpg" class="card-img-top" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title">Fall / Winter Lookbook</h5>
+            <p class="card-text text-muted">Creative direction, styling, and campaign photography for seasonal
+              collection.</p>
+            <a href="#" class="btn btn-outline-light btn-sm">View case</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card project-card bg-black border-secondary overflow-hidden">
+          <img src="n1.jpg" class="card-img-top" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title">Capsule Collection Launch</h5>
+            <p class="card-text text-muted">Product design and e-commerce with integrated social campaign.</p>
+            <a href="#" class="btn btn-outline-light btn-sm">View case</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- More projects -->
+      <div class="col-md-6">
+        <div class="card project-card bg-black border-secondary overflow-hidden">
+          <img src="n5.jpg" class="card-img-top" alt="Project 3">
+          <div class="card-body">
+            <h5 class="card-title">Brand Identity Refresh</h5>
+            <p class="card-text text-muted">Logo, typography, and visual system for boutique label.</p>
+            <a href="#" class="btn btn-outline-light btn-sm">View case</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div id="first" class="card project-card bg-black border-secondary overflow-hidden">
+          <img src="g7.jpg" class="card-img-top" alt="Project 4">
+          <div class="card-body">
+            <h5 class="card-title">Sustainable Materials Study</h5>
+            <p class="card-text text-muted">Material sourcing and small-batch production plan.</p>
+            <a href="#" class="btn btn-outline-light btn-sm">View case</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-5 text-center">
+      <a href="contact.html" class="btn btn-light rounded-pill px-4">Work with me</a>
+    </div>
+  </main>
+
+  <footer class="pt-5 pb-4 border-top border-secondary">
+    <div class="container text-center small text-muted">© 2025 ShoLebas</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
